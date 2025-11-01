@@ -1,0 +1,11 @@
+FRIST SETEP 
+-- download the  dependencies
+-- i download  a dataset from kaggle for 18 holywood celberity with 100+ photo for each celberity after that i remove 13 celberity from dataset and each celberity still have only 40 photo 
+Seconde SETEP
+-- usring the scripte spilt-dataset 30 photo for each lable and 10 between   train and test on "splitdata".dir 
+Thrid SETEP
+--  download  haarcascade_frontalface_default.xml from git hub to use for exrtact faces from faces 
+four SETEP
+-- than we use face_extraction to load data from the orginal data set and extract the faces and split data on Celebrity Faces\extracted_faces\train &test
+and Save the generated images for both sets into the same compressed ‘.npz’ file.rr 
+ 
